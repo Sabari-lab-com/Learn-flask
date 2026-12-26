@@ -1,0 +1,16 @@
+{% extends "base.html"%}
+
+{% block title %}About{% endblock %}
+
+{% block content %}
+<ul>
+    {% for skill in skills %}
+        <li>{{skill}}</li>
+    {% else %}
+    <li>
+        No skills added
+    </li>
+    {% endfor%}
+</ul>
+    
+{%endblock%}

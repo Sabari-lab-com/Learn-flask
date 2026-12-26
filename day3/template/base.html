@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Dynamically generate the static path to style.css -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>{% block title %}My Flask Site{% endblock %}</title>
+</head>
+<body>
+    <nav>
+        <a href="{{ url_for('home') }}">Home</a> | 
+        <a href="{{ url_for('projects') }}">Projects</a>|
+        <a href="{{url_for('about')}}">About</a>
+    </nav>
+    <hr>
+
+    <!-- Main Content Container -->
+    <main>
+        {% block content %}
+        <!-- Child template content will be injected here -->
+        {% endblock %}
+    </main>
+
+    <hr>
+    <footer>
+        <p>&copy; 2026 Flask Master Class. Built by a single-person dev team!</p>
+    </footer>
+</body>
+</html>

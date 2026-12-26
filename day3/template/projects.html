@@ -1,0 +1,22 @@
+{% extends "base.html" %} 
+
+{% block title %}My Projects{% endblock %} 
+
+{% block content %} 
+
+<h1>Project Showcase</h1> 
+<p>Here are the applications built during the master class:</p> 
+
+<ul>
+     {% for project in project_list %} 
+    
+    <li><strong>{{ project.name }}</strong>: {{ project.description }}</li> 
+    
+    {% else %} 
+
+        <li>No projects available yet.</li>
+        
+    {% endfor %} 
+</ul> 
+        
+{% endblock %}
